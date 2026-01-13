@@ -18,12 +18,12 @@ const Portfolio = () => {
 
   const categories = [
     { id: 'all', name: 'All Campaigns' },
-    { id: 'fashion', name: 'Fashion' },
-    { id: 'food', name: 'Food' },
-    { id: 'tech', name: 'Technology' },
-    { id: 'beauty', name: 'Beauty' },
-    { id: 'travel', name: 'Travel' },
-    { id: 'fitness', name: 'Fitness' }
+    { id: 'fashion', name: '' },
+    { id: 'food', name: '' },
+    { id: 'tech', name: '' },
+    { id: 'beauty', name: '' },
+    { id: 'travel', name: '' },
+    { id: 'fitness', name: '' }
   ];
 
   const filteredItems = selectedCategory === 'all' 

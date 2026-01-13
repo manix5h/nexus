@@ -26,10 +26,10 @@ const Contact = () => {
   };
 
   const contactInfo = [
-    { icon: <FaEnvelope />, title: 'Email', info: 'hello@logopromo.in', link: 'mailto:hello@logopromo.in' },
-    { icon: <FaPhone />, title: 'Phone', info: '+91 98765 43210', link: 'tel:+919876543210' },
-    { icon: <FaMapMarkerAlt />, title: 'Office', info: 'Mumbai, India', link: '#' },
-    { icon: <FaClock />, title: 'Support', info: '24/7 Online', link: '#' }
+    { icon: <FaEnvelope />, title: 'Email', info: 'infonexusprivatelimited@gmail.com', link: 'infonexusprivatelimited@gmail.com' },
+
+    { icon: <FaMapMarkerAlt />, title: 'Office', info: 'Kota Rajasthan', link: '#' },
+    { icon: <FaClock />, title: 'Support', info: '24/7 Online', link: 'https://t.me/nexuspvt' }
   ];
 
   return (
@@ -110,7 +110,7 @@ const Contact = () => {
             transition={{ type: 'spring' }}
             className="bg-white p-8 rounded-xl shadow-lg"
           >
-            <h3 className="text-2xl font-bold mb-6">Start Your Campaign</h3>
+            <h3 className="text-2xl font-bold mb-6">Contact Us</h3>
             <form onSubmit={handleSubmit} className="space-y-6">
               <motion.div
                 initial={{ opacity: 0, y: 20 }}
@@ -152,7 +152,7 @@ const Contact = () => {
                 transition={{ delay: 0.3 }}
               >
                 <label className="block text-sm font-medium text-gray-700 mb-2">
-                  Company/Brand Name
+                  Profile Link
                 </label>
                 <input
                   type="text"
@@ -168,14 +168,14 @@ const Contact = () => {
                 transition={{ delay: 0.4 }}
               >
                 <label className="block text-sm font-medium text-gray-700 mb-2">
-                  Campaign Requirements *
+                  Desciption *
                 </label>
                 <textarea
                   rows={4}
                   value={formData.message}
                   onChange={(e) => setFormData({...formData, message: e.target.value})}
                   className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent transition-all resize-none"
-                  placeholder="Describe your logo, target audience, budget, timeline..."
+                  placeholder=" Briefly describe your proposal..."
                   required
                 />
               </motion.div>

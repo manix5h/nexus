@@ -2,6 +2,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { FaInstagram, FaFacebook, FaTwitter, FaLinkedin, FaHeart, FaEnvelope } from 'react-icons/fa';
+import logo from "../assets/logo.png";
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
@@ -35,8 +36,12 @@ const Footer = () => {
               whileHover={{ scale: 1.05 }}
               className="flex items-center space-x-2 mb-4"
             >
-              <FaInstagram className="text-3xl text-pink-500" />
-              <span className="text-xl font-bold">LogoPromo</span>
+               <img src={logo} alt="" className='h-16 w-16 mt-4' />
+                          <span >
+                            Nexus <span className='text-pink-600'>
+                              Pvt
+                            </span>
+                          </span>
             </motion.div>
             <p className="text-gray-400 mb-4">
               India's #1 platform for Instagram logo promotion. Connect with 500+ verified pages.
@@ -127,7 +132,7 @@ const Footer = () => {
         >
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
             <p className="text-gray-400 text-sm flex items-center space-x-1">
-              <span>© {currentYear} LogoPromo. Made with</span>
+              <span>© {currentYear} Nexus Pvt</span>
               <FaHeart className="text-red-500" />
               <span>in India</span>
             </p>

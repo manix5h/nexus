@@ -125,7 +125,7 @@ const About = () => {
                     className="flex items-center space-x-3"
                   >
                     <span className="w-8 h-8 bg-white/20 rounded-full flex items-center justify-center text-sm font-bold">1</span>
-                    <span>Register your Instagram page</span>
+                    <span>Get In Touch</span>
                   </motion.div>
                   <motion.div
                     initial={{ opacity: 0, x: -20 }}
@@ -134,7 +134,7 @@ const About = () => {
                     className="flex items-center space-x-3"
                   >
                     <span className="w-8 h-8 bg-white/20 rounded-full flex items-center justify-center text-sm font-bold">2</span>
-                    <span>Companies create campaigns</span>
+                    <span>Join Our Community</span>
                   </motion.div>
                   <motion.div
                     initial={{ opacity: 0, x: -20 }}

@@ -1,5 +1,5 @@
-import { useState } from 'react'
 
+import { Routes, Route, BrowserRouter } from 'react-router-dom';
 import './App.css'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
@@ -9,32 +9,45 @@ import Services from './components/Service'
 import Testimonials from './components/Testimonials'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
-import SocialProofCounter from './components/SocialProofCounter'
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+
+
 function App() {
-  const [count, setCount] = useState(0)
+ 
 
   return (
-    <>
-   <Router>
-     <Navbar/>
-    <Hero/>
-        {/* Add these new sections */}
-      <section className="py-16 bg-gray-50">
-        <div className="container-custom">
-          <SocialProofCounter />
-        </div>
-      </section>
-    <About/>
-    <Portfolio/>
-    <Services/>
-    <Testimonials/>
-    <Contact/>
-    <Footer/>
-   
-   </Router>
-    </>
-  )
+      <BrowserRouter>
+      <div className="min-h-screen bg-gray-50">
+        <Navbar />
+        
+        <Routes>
+          <Route 
+            path="/" 
+            element={
+              <>
+                <Hero />
+               
+                <About />
+                
+                <Services />
+                <Testimonials />
+               
+                <Contact />
+                
+              </>
+            } 
+          />
+       
+          
+          
+          
+        </Routes>
+        
+        <Footer />
+      </div>
+    </BrowserRouter>
+  );
 }
+  
+
 
 export default App

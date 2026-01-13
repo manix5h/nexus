@@ -96,9 +96,9 @@ const Hero = () => {
           className="flex justify-center items-center space-x-8 mb-12"
         >
           {[
-            { icon: <FaInstagram />, number: '500+', label: 'Pages' },
+            { icon: <FaInstagram />, number: '5000+', label: 'Pages' },
             { icon: <FaRocket />, number: '1K+', label: 'Campaigns' },
-            { icon: <FaUsers />, number: '10K+', label: 'Brands' }
+            { icon: <FaUsers />, number: '1K+', label: 'Brands' }
           ].map((stat, index) => (
             <motion.div
               key={index}
@@ -129,14 +129,14 @@ const Hero = () => {
             whileTap={{ scale: 0.95 }}
             className="btn-primary bg-white text-primary hover:bg-gray-100"
           >
-            Register Your Page
+            
           </motion.button>
           <motion.button
             whileHover={{ scale: 1.05, y: -5 }}
             whileTap={{ scale: 0.95 }}
             className="btn-secondary border-white text-white hover:bg-white hover:text-primary"
           >
-            Start Campaign
+            
           </motion.button>
         </motion.div>
 

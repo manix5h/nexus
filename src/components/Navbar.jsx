@@ -3,6 +3,7 @@ import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { FaInstagram, FaBars, FaTimes, FaUser } from 'react-icons/fa';
 import { Link } from 'react-router-dom';
+import logo from "../assets/logo.png";
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -40,9 +41,11 @@ const Navbar = () => {
             whileHover={{ scale: 1.05 }}
             className="flex items-center space-x-2"
           >
-            <FaInstagram className={`text-3xl ${scrolled ? 'text-primary' : 'text-white'}`} />
+           <img src={logo} alt="" className='h-24 w-24 mt-4' />
             <span className={`text-2xl font-bold ${scrolled ? 'text-gray-900' : 'text-white'}`}>
-              Nexus Pvt
+              Nexus <span className='text-pink-600'>
+                Pvt
+              </span>
             </span>
           </motion.div>
 
@@ -61,7 +64,7 @@ const Navbar = () => {
                 whileTap={{ scale: 0.95 }}
               >
                 <Link
-                  to={`/${item.toLowerCase()}`}
+                  to={`/`}
                   className={`font-medium transition-colors ${
                     scrolled ? 'text-gray-700 hover:text-primary' : 'text-white hover:text-yellow-300'
                   }`}
@@ -104,7 +107,7 @@ const Navbar = () => {
                     transition={{ delay: 0.1 }}
                   >
                     <Link
-                      to={`/${item.toLowerCase()}`}
+                      to={`/`}
                       className="block px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-lg"
                       onClick={() => setIsOpen(false)}
                     >
